@@ -38,8 +38,12 @@ A free e-book library where readers discover titles, save favorites, track their
 
 🔗 [Live demo](https://read-master-library.web.app) · 💻 [Source code](https://github.com/StudyGeng/Read_Master)
 
-### 📱 Also built: Mobile Price Checker
-An Android price checker connected to a school cooperative's product database. `Android` `Java` `MySQL`
+### 📱 [UTS SmartShop](https://github.com/ngu-ming-henn/MyPrice_UTS) — Mobile pre-order and QR pickup
+A group project for the UTS Koperasi. Students check prices, pre-order, and collect with a QR code, while crew and the owner manage orders and stock. Includes a budget meal planner, a voice assistant in English and Malay, an expiry-date scanner, and a web admin with sales analytics.
+
+`Flutter` `Dart` `Firebase Authentication` `Firestore` `Google ML Kit` `Firebase Hosting`
+
+🔗 [Web Admin](https://uts-smartshop.web.app) · 💻 [Source code](https://github.com/ngu-ming-henn/MyPrice_UTS)
 
 ## 💼 Experience
 
